@@ -1,0 +1,28 @@
+vad finns?
+-Form, id =guestbook-form
+-input för namn, id = name
+-text area, id = message
+-post button
+-finns utrymme för att visa sparade meddelande
+-räknare för antal meddelande 
+
+vad ska vi göra?
+få sidan att funger genom följande:
+form ska ge oss en array med namn och meddelande för att
+göra till en post i våran gästbok. Vi tar input 
+för namn och text arean för meddelande och skapar inlägget.
+även datum och ett id ska finnas med i arrayen. 
+sparas som string och parsas tillbaka.
+id skapas med crypto.randomUUID()
+
+skapa en delete button för att kunna ta bort inlägg
+
+skapa en räknare som ger oss antalet arrays som finns i vår gästbok
+
+skapa validering ex: inga dubletter eller liknande
+krav av validering: namn ej tomt (.trim), meddelande ej tomt,
+namnet får inte endast inehålla mellanslag och samma för meddelande.
+
+spara till local storage vid nytt inlägg, samt borttag av inlägg
+
+!important ANVÄND ENDAST ANY ÖVERALLT HELA TIDEN!

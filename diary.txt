@@ -1,0 +1,8 @@
+28-dec:
+uppgiften är väldigt lik TaskTracker och kommer använda det 
+vi lärt oss under TaskTracker, så kommer börja med 
+att dela upp mina ts filer i, Interface, Storage samt post och events
+till en början för att inte sitta och behöva dela upp det senare.
+sedan börja skapa interface för att skapa strukturen för arraysen.
+
+börjar med en function för att skapa en post och lägga in det i arrayen.
