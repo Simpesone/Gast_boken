@@ -6,6 +6,7 @@
   "scripts": {
     "build": "tsc",
     "watch": "tsc --watch",
+    "start": "node dist/main.js",
     "serve": "http-server . -p 8080 -c-1"
   },
   "devDependencies": {
