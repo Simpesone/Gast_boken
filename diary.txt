@@ -5,4 +5,9 @@ att dela upp mina ts filer i, Interface, Storage samt post och events
 till en början för att inte sitta och behöva dela upp det senare.
 sedan börja skapa interface för att skapa strukturen för arraysen.
 
-börjar med en function för att skapa en post och lägga in det i arrayen.
+börjar med att testa för att se till att arrayen funkar,
+har väldigt svårt att komma igång då det är helt annorlunda när man inte har "grund"
+som man fick under semenarium. svårt att hitta vart man ska börja, svårt att dela upp 
+projektet i små etapper för att kollar mest videos och letar efter attack vägar att ta ann projektet.
+vill inte heller sno all funktion av TaskTracker då jag vill knäcka nöten att starta från nytt.
+
