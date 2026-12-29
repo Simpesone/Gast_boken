@@ -11,3 +11,7 @@ som man fick under semenarium. svårt att hitta vart man ska börja, svårt att 
 projektet i små etapper för att kollar mest videos och letar efter attack vägar att ta ann projektet.
 vill inte heller sno all funktion av TaskTracker då jag vill knäcka nöten att starta från nytt.
 
+fick snegla på addtask för att komma igång, nu går det att skapa objet,object /sträng, sträng.
+exporterade posts så jag kan logga arrayen 
+Efter meddelande med Peter så är det rimligt att kopiera gammal kod och översätta till detta projekt.
+så nu kommer det rulla in lite mer.

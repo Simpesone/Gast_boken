@@ -4,11 +4,10 @@ export interface Post{
     message:string;
     createdAt:string;
 }
-/* test inlägg
+//test inlägg
 export let testPost:Post = {
 id: "123",
 name: "123",
 message: "123",
 createdAt: "123"
 }
-*/

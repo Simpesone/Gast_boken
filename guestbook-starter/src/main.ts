@@ -1,5 +1,11 @@
-// Write your TypeScript code here.
-//import { testPost } from "./Interface.js";
+
+import { Post,testPost } from "./Interface.js";
+
+import { addPost,posts,removePost,getPostById } from "./post.js";
 
 
-// test:console.log(testPost)
+addPost("Kevin", "HejHej 123");
+
+console.log(posts);
+
+console.log(posts + "removed");
