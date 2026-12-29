@@ -9,7 +9,7 @@ function postValidation(name: string, message: string) {
         return "Name cannot be empty";
      }
      if (name.trim().length > 35) {
-        return "Name cannot exceed 25 characters";
+        return "Name cannot exceed 35 characters";
      }
      if (message.trim() === ""){
         return"Message must contain characters";
