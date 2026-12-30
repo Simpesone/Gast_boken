@@ -1,4 +1,6 @@
-import { Post } from "./Interface";
+import { Post } from "./Interface.js";
+import { loadPost, savePost } from "./storage.js";
+
 
 //posts = inläggen 
 export const posts: Post[] = [];
@@ -19,12 +21,12 @@ function postValidation(name: string, message: string) {
      }
 }
 //lägg till inlägg, localestring i date för att få datorns tidszon 
-export function addPost(name:string, message:string): Post | undefined{
+export function addPost(name:string, message:string): Post | string{
     const validationError = postValidation(name,message);
 
     if (validationError === null){
       console.log(validationError)
-      return undefined;
+      return "Error";
     }
     const post:Post ={
       id:crypto.randomUUID(),
@@ -37,6 +39,7 @@ export function addPost(name:string, message:string): Post | undefined{
 
     console.log(`posted ${post.name + post.message}`)
     return post;
+   
 }
 //
 function getPosts(): Post[]{

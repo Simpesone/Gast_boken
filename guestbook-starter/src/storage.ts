@@ -1,5 +1,5 @@
-import { posts } from "./post";
-import { Post } from "./Interface";
+import { posts } from "./post.js";
+import { Post } from "./Interface.js";
 
 const STORAGE_KEY = "previous-posts";
 
